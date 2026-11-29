@@ -8,22 +8,25 @@
 
 I focus on what happens after the first successful run: checking the output, tracing failures, and making the work repeatable.
 
-### Current project
+## Current project
 
 At Prysai Lab, I work on the **[LLM Playbook](https://github.com/Prysai/Prysai-LLM-Playbook)**, an open curriculum for learning to work with language models. Start with the [guided foundation route](https://docs.prysai.com/llm-playbook/); there’s nothing to install.
 
-### Selected upstream work
+## Selected upstream work
 
-**[Jupyter Chat](https://github.com/jupyterlab/jupyter-chat/pull/521)** — made chat updates synchronous and [avoided SQLite lock contention](https://github.com/jupyterlab/jupyter-chat/pull/486) in parallel UI tests.
-
-**[Babysitter](https://github.com/a5c-ai/babysitter/pull/1727)** — reused the active session run without changing how explicit requests or runs across sessions are handled.
-
-**[Open Connector](https://github.com/oomol-lab/open-connector/pull/342)** — extended credential redaction in run logs to more URL forms.
-
-**[GitGalaxy](https://github.com/squid-protocol/gitgalaxy/pull/1764)** — corrected how the parser handles `#else` when the preprocessor condition is unknown.
+<dl>
+  <dt><a href="https://github.com/jupyterlab/jupyter-chat/pull/521">Jupyter Chat</a></dt>
+  <dd>Made chat updates synchronous and <a href="https://github.com/jupyterlab/jupyter-chat/pull/486">avoided SQLite lock contention</a> in parallel UI tests.</dd>
+  <dt><a href="https://github.com/a5c-ai/babysitter/pull/1727">Babysitter</a></dt>
+  <dd>Reused the active session run without changing how explicit requests or runs across sessions are handled.</dd>
+  <dt><a href="https://github.com/oomol-lab/open-connector/pull/342">Open Connector</a></dt>
+  <dd>Extended credential redaction in run logs to more URL forms.</dd>
+  <dt><a href="https://github.com/squid-protocol/gitgalaxy/pull/1764">GitGalaxy</a></dt>
+  <dd>Corrected how the parser handles <code>#else</code> when the preprocessor condition is unknown.</dd>
+</dl>
 
 <details>
-<summary>Browse more merged pull requests</summary>
+<summary>Open the full contribution record</summary>
 
 - [jupyterlab/jupyter-chat](https://github.com/jupyterlab/jupyter-chat) · [PR #521](https://github.com/jupyterlab/jupyter-chat/pull/521) · [#486](https://github.com/jupyterlab/jupyter-chat/pull/486)\
   Eliminated SQLite YStore lock contention in parallel UI tests, then made internal chat ID and timestamp mutations synchronous while retaining observer delivery without background-task leakage.
@@ -95,7 +98,7 @@ Maintenance format for future entries:
 Only add an entry after the upstream PR is actually merged.
 -->
 
-### Background
+## Background
 
 My background is in network operations and independent development. My work also includes retrieval and evaluation, MCP, and training and fine-tuning image models.
 
