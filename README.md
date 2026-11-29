@@ -1,29 +1,52 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.svg" />
-  <img src="assets/profile-banner-light.svg" alt="Ruiming Zhao" width="640" />
+  <img src="assets/profile-banner-light.svg" alt="Ruiming Zhao — AI agents and developer tools" width="100%" />
 </picture>
 
-**AI agents and developer tools**
+I build AI agents and developer tools. My focus is what happens after the first successful run: checking the output, tracing failures, and making the work repeatable.
 
-I focus on what happens after the first successful run: checking the output, tracing failures, and making the work repeatable.
+### Featured project
 
-## Current project
+<table width="100%">
+  <tr>
+    <td valign="top" width="100%">
+      <sub>BUILDING AT PRYSAI LAB</sub><br />
+      <strong><a href="https://github.com/Prysai/Prysai-LLM-Playbook">Prysai LLM Playbook</a></strong><br />
+      An open curriculum for writing clear requests and checking model output.<br />
+      <a href="https://docs.prysai.com/llm-playbook/">Start the guided foundation route</a>
+    </td>
+  </tr>
+</table>
 
-At Prysai Lab, I work on the **[LLM Playbook](https://github.com/Prysai/Prysai-LLM-Playbook)**, an open curriculum for learning to work with language models. Start with the [guided foundation route](https://docs.prysai.com/llm-playbook/); there’s nothing to install.
+### Selected upstream work
 
-## Selected upstream work
-
-<dl>
-  <dt><a href="https://github.com/jupyterlab/jupyter-chat/pull/521">Jupyter Chat</a></dt>
-  <dd>Made chat updates synchronous and <a href="https://github.com/jupyterlab/jupyter-chat/pull/486">avoided SQLite lock contention</a> in parallel UI tests.</dd>
-  <dt><a href="https://github.com/a5c-ai/babysitter/pull/1727">Babysitter</a></dt>
-  <dd>Reused the active session run without changing how explicit requests or runs across sessions are handled.</dd>
-  <dt><a href="https://github.com/oomol-lab/open-connector/pull/342">Open Connector</a></dt>
-  <dd>Extended credential redaction in run logs to more URL forms.</dd>
-  <dt><a href="https://github.com/squid-protocol/gitgalaxy/pull/1764">GitGalaxy</a></dt>
-  <dd>Corrected how the parser handles <code>#else</code> when the preprocessor condition is unknown.</dd>
-</dl>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <sub>TEST RELIABILITY</sub><br />
+      <strong><a href="https://github.com/jupyterlab/jupyter-chat/pull/521">Jupyter Chat</a></strong><br />
+      Made chat updates synchronous and <a href="https://github.com/jupyterlab/jupyter-chat/pull/486">avoided SQLite lock contention</a> in parallel UI tests.
+    </td>
+    <td width="50%" valign="top">
+      <sub>AGENT RUNTIME</sub><br />
+      <strong><a href="https://github.com/a5c-ai/babysitter/pull/1727">Babysitter</a></strong><br />
+      Reused the active session run without changing explicit run behavior.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>RUN LOGS</sub><br />
+      <strong><a href="https://github.com/oomol-lab/open-connector/pull/342">Open Connector</a></strong><br />
+      Extended credential redaction to more URL forms.
+    </td>
+    <td width="50%" valign="top">
+      <sub>PARSER CORRECTNESS</sub><br />
+      <strong><a href="https://github.com/squid-protocol/gitgalaxy/pull/1764">GitGalaxy</a></strong><br />
+      Fixed <code>#else</code> handling when a preprocessor condition is unknown.
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary>Open the full contribution record</summary>
@@ -98,7 +121,7 @@ Maintenance format for future entries:
 Only add an entry after the upstream PR is actually merged.
 -->
 
-## Background
+### Background
 
 My background is in network operations and independent development. My work also includes retrieval and evaluation, MCP, and training and fine-tuning image models.
 
