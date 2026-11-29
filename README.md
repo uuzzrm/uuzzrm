@@ -1,21 +1,26 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.svg" />
-  <img src="assets/profile-banner-light.svg" alt="Ruiming Zhao" width="100%" />
+  <img src="assets/profile-banner-light.svg" alt="Ruiming Zhao" width="640" />
 </picture>
 
-I build AI agents and developer tools. I focus on what happens after the first successful run: how to check the output, debug a failure, and make the workflow repeatable.
+**AI agents and developer tools**
 
-### Building at Prysai Lab
+I focus on what happens after the first successful run: checking the output, tracing failures, and making the work repeatable.
 
-The [Prysai LLM Playbook](https://github.com/Prysai/Prysai-LLM-Playbook) is an open curriculum for learning to work with language models. [Start with the guided reading site](https://docs.prysai.com/llm-playbook/); the foundation route needs no setup.
+### Current project
+
+At Prysai Lab, I work on the **[LLM Playbook](https://github.com/Prysai/Prysai-LLM-Playbook)**, an open curriculum for learning to work with language models. Start with the [guided foundation route](https://docs.prysai.com/llm-playbook/); there’s nothing to install.
 
 ### Selected upstream work
 
-- **[Jupyter Chat](https://github.com/jupyterlab/jupyter-chat/pull/521)** — made chat updates synchronous and [fixed SQLite lock contention](https://github.com/jupyterlab/jupyter-chat/pull/486) in parallel tests.
-- **[Babysitter](https://github.com/a5c-ai/babysitter/pull/1727)** — reused the active session-start run without changing the rules for explicit runs or runs across sessions.
-- **[Open Connector](https://github.com/oomol-lab/open-connector/pull/342)** — redacted credentials from more URL forms in run logs.
-- **[GitGalaxy](https://github.com/squid-protocol/gitgalaxy/pull/1764)** — fixed how the parser handles `#else` when the preprocessor condition is unknown.
+**[Jupyter Chat](https://github.com/jupyterlab/jupyter-chat/pull/521)** — made chat updates synchronous and [avoided SQLite lock contention](https://github.com/jupyterlab/jupyter-chat/pull/486) in parallel UI tests.
+
+**[Babysitter](https://github.com/a5c-ai/babysitter/pull/1727)** — reused the active session run without changing how explicit requests or runs across sessions are handled.
+
+**[Open Connector](https://github.com/oomol-lab/open-connector/pull/342)** — extended credential redaction in run logs to more URL forms.
+
+**[GitGalaxy](https://github.com/squid-protocol/gitgalaxy/pull/1764)** — corrected how the parser handles `#else` when the preprocessor condition is unknown.
 
 <details>
 <summary>Browse more merged pull requests</summary>
@@ -90,9 +95,11 @@ Maintenance format for future entries:
 Only add an entry after the upstream PR is actually merged.
 -->
 
-### How I work
+### Background
 
-My background is in network operations and independent development. My current work spans agent runtimes, MCP, retrieval and evaluation, as well as training and fine-tuning image models. I’m particularly interested in failures that only show up when tools, permissions, and live state meet.
+My background is in network operations and independent development. My work also includes retrieval and evaluation, MCP, and training and fine-tuning image models.
+
+[Prysai Lab](https://github.com/Prysai) / [Studio website](https://prysai.com/) / [Hugging Face](https://huggingface.co/uuzzrm)
 
 <details>
 <summary>Upstream projects I follow</summary>
@@ -124,5 +131,3 @@ Historical snapshots of total stars across tracked public repositories, not the 
 [Data and snapshot dates](data/account-stars.json) · [Collection workflow](https://github.com/uuzzrm/uuzzrm/actions/workflows/update-account-stars.yml)
 
 </details>
-
-Find my work at [Prysai Lab](https://github.com/Prysai) and on [Hugging Face](https://huggingface.co/uuzzrm).
