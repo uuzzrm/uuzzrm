@@ -26,7 +26,7 @@ I build AI agents and developer tools. My focus is what happens after the first 
     <td width="50%" valign="top">
       <sub>TEST RELIABILITY</sub><br />
       <strong><a href="https://github.com/jupyterlab/jupyter-chat/pull/521">Jupyter Chat</a></strong><br />
-      Made chat updates synchronous and <a href="https://github.com/jupyterlab/jupyter-chat/pull/486">avoided SQLite lock contention</a> in parallel UI tests.
+      Made chat updates synchronous and <a href="https://github.com/jupyterlab/jupyter-chat/pull/486">fixed SQLite contention</a> in parallel UI tests.
     </td>
     <td width="50%" valign="top">
       <sub>AGENT RUNTIME</sub><br />
